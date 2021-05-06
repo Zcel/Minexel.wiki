@@ -1,0 +1,1 @@
+Please take note that the leveling system on our Network is not shared for each and every minigame, so if you gain a new level in the MLG Rush minigame it wont apply in the Duels Minigame.
