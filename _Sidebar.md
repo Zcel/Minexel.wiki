@@ -1,6 +1,6 @@
 ## **Wiki**
 
-* [Home](https://github.com/Zcel/Minexel/home)
+* [Home](https://github.com/Zcel/Minexel/wiki)
 
 ## **General Information**
 
