@@ -1,2 +1,2 @@
-**/Emoji**
-Description: Lists all the emojis (note: must be Prime+)
+1. **/Emoji**
+2. Description: Lists all the emojis (note: must be Prime+)
